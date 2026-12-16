@@ -17,7 +17,7 @@ export const ProductDetailPage = () => {
             setData(null);
             const toastId = toast.loading("Fetching Product Details...");
             try {
-                const response = await axios.get(`http://localhost:8080/api/product/${id}`);
+                const response = await axios.get(`https://ecom-javafullstack-api.onrender.com/api/product/${id}`);
                 console.log(response.data);
                 setData(response.data);
                 toast.update(toastId,{

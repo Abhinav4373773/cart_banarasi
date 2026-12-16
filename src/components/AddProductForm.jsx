@@ -29,7 +29,7 @@ export const AddProductForm = () => {
         console.log("Submit handler called");
         const addData = async(formdata)=>{
             try {
-                const response=await axios.post("http://localhost:8080/api/add/Product",formdata);
+                const response=await axios.post("https://ecom-javafullstack-api.onrender.com/api/add/Product",formdata);
                 toast.success(typeof response.data==="string" ? response.data : "Product Added Successfully.",{
                     autoClose: 2000,
                     onClose: ()=>navigate("/")

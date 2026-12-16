@@ -9,7 +9,7 @@ export const Home = ({data, setData, addProduct}) => {
   const navigate = useNavigate();
     async function fetchData(){
         try {
-            const response = await axios.get("http://localhost:8080/api/all/product");
+            const response = await axios.get("https://ecom-javafullstack-api.onrender.com/api/all/product");
             setData(response.data);
         } catch (error) {
             console.log(error);
